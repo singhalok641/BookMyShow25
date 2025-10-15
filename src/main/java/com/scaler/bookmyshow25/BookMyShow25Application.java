@@ -8,6 +8,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class BookMyShow25Application {
 
     public static void main(String[] args) {
+
         SpringApplication.run(BookMyShow25Application.class, args);
     }
 
